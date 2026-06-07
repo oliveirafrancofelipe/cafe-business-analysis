@@ -1,0 +1,25 @@
+# ── Data (not shared, for privacy) ────────────────────────────────────────────
+data/
+*.csv
+
+# ── Generated plot exports ────────────────────────────────────────────────────
+# (Figures are embedded inside the notebook; the PDF exports are not committed)
+plots/
+*.pdf
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

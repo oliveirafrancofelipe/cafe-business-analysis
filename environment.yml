@@ -1,0 +1,12 @@
+name: cafe-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy
+  - pandas
+  - matplotlib
+  - python-dateutil
+  - rapidfuzz
+  - jupyterlab
+  - ipykernel
